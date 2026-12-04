@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xPay × Sramana Giri</title>
+<meta name="description" content="Applying for Marketing Lead at xPay: what I'll bring to the table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lime:#D6EA12;--lime-d:#C3D60C;--ink:#121212;--bg:#F3F4F1;--card:#FFFFFF;
+  --muted:#5E605B;--line:#E2E4DE;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Instrument Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.55;overflow-x:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:var(--lime);border-bottom:1px solid rgba(0,0,0,.06)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;text-decoration:none;white-space:nowrap}
+.logo .mark{width:22px;height:22px;border-radius:50%;background:var(--ink);display:grid;place-items:center;color:var(--lime);font-size:12px;font-weight:600}
+.pills{display:flex;background:#fff;border-radius:999px;padding:4px}
+.pills a{font-size:13px;font-weight:500;padding:7px 14px;border-radius:999px;text-decoration:none}
+.pills a:hover{background:var(--bg)}
+.pills a.on{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;padding:11px 20px;border-radius:999px;text-decoration:none;border:1px solid var(--ink);transition:background .25s,color .25s}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.dark:hover{background:#2b2b2b}
+.btn.light{background:#fff;border-color:#fff;color:var(--ink)}
+.btn.lime{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.btn.lime:hover{background:#e4f53a}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.btn.ghost:hover{border-color:#fff}
+
+/* hero */
+.hero-top{background:var(--lime);padding:90px 0 80px;position:relative;overflow:hidden}
+.hero-top .kicker{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:500;background:rgba(255,255,255,.55);padding:6px 14px;border-radius:999px;margin-bottom:28px}
+.hero-top h1{font-size:clamp(40px,6.4vw,84px);line-height:1.02;letter-spacing:-.035em;font-weight:500;max-width:980px;position:relative;z-index:2}
+.hero-top h1 .serif{letter-spacing:-.01em}
+.star{position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:340px;height:340px;opacity:.5;z-index:1}
+.hero-bottom{display:grid;grid-template-columns:1fr 1fr;background:var(--ink);color:#fff;position:relative}
+.hero-bottom .txt{padding:72px 64px;display:flex;flex-direction:column;justify-content:flex-end}
+.hero-bottom .eyebrow{font-size:30px;font-weight:500;letter-spacing:-.02em}
+.hero-bottom .sub{font-size:13px;color:#bdbdbd;margin-bottom:22px}
+.hero-bottom p{font-size:16px;color:#d9d9d9;max-width:440px;margin-bottom:28px}
+.hero-bottom .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.hero-bottom .ph{min-height:460px;background:url("https://images.unsplash.com/photo-1781246212288-7fa538344718?w=1400&q=80&auto=format&fit=crop") center/cover}
+.badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:120px;height:120px;border-radius:50%;background:#fff;display:grid;place-items:center;z-index:3}
+.badge svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.badge span{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:18px}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* sections */
+section{padding:110px 0}
+.label{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--ink);color:var(--lime);margin-bottom:22px}
+h2{font-size:clamp(32px,4.4vw,56px);line-height:1.05;letter-spacing:-.03em;font-weight:500;margin-bottom:28px}
+.lead p{font-size:19px;line-height:1.6;color:#2a2a2a;max-width:760px;margin-bottom:18px}
+.lead p strong{font-weight:600}
+.lead a{text-decoration-color:var(--lime-d);text-decoration-thickness:2px;text-underline-offset:3px}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:48px 0 40px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px}
+.stat b{display:block;font-size:44px;font-weight:500;letter-spacing:-.03em;line-height:1}
+.stat span{display:block;font-size:14px;color:var(--muted);margin-top:10px}
+.stat.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.stat.dark span{color:#bdbdbd}
+.stat.lime{background:var(--lime);border-color:var(--lime)}
+.gapline{background:var(--ink);color:#fff;border-radius:24px;padding:34px 40px;font-size:clamp(22px,2.6vw,32px);letter-spacing:-.02em;line-height:1.25;font-weight:500}
+.gapline em{font-style:normal;color:var(--lime)}
+
+/* bring header */
+.bring{background:var(--lime);padding:90px 0 80px}
+.bring h2{font-size:clamp(44px,7vw,96px);margin:0;letter-spacing:-.04em}
+.bring .idx{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:44px}
+.bring .idx a{text-decoration:none;background:rgba(255,255,255,.55);border-radius:18px;padding:18px;transition:background .25s}
+.bring .idx a:hover{background:#fff}
+.bring .idx b{display:block;font-size:34px;font-weight:500;letter-spacing:-.03em}
+.bring .idx span{font-size:14px;font-weight:500;line-height:1.3;display:block;margin-top:6px}
+
+/* idea blocks */
+.idea{padding:100px 0;border-bottom:1px solid var(--line)}
+.idea .head{display:grid;grid-template-columns:180px 1fr;gap:40px;align-items:start;margin-bottom:40px}
+.num{font-size:clamp(84px,11vw,150px);line-height:.85;letter-spacing:-.06em;font-weight:500;color:var(--ink)}
+.num i{display:block;width:56px;height:8px;background:var(--lime);margin-top:18px;border-radius:4px}
+.idea h3{font-size:clamp(30px,3.8vw,50px);line-height:1.05;letter-spacing:-.03em;font-weight:500;margin-bottom:18px}
+.on{display:inline-flex;gap:8px;align-items:baseline;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+.on b{font-weight:600}
+.on a{text-decoration-color:var(--lime-d);text-decoration-thickness:2px;text-underline-offset:3px}
+.idea .body{display:grid;grid-template-columns:180px 1fr 420px;gap:40px}
+.idea .copy p{font-size:17.5px;line-height:1.65;color:#2a2a2a;margin-bottom:18px}
+.idea .copy p:first-child{font-size:21px;line-height:1.5;color:var(--ink);font-weight:500;letter-spacing:-.01em}
+.idea .copy a{text-decoration-color:var(--lime-d);text-decoration-thickness:2px;text-underline-offset:3px}
+.ref{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;align-self:start;position:sticky;top:100px}
+.ref .img{aspect-ratio:1.9/1;background-size:cover;background-position:center;border-bottom:1px solid var(--line)}
+.ref .rt{padding:22px 24px 24px}
+.ref small{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--lime);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.ref p{font-size:15px;line-height:1.55;color:#2a2a2a}
+.ref a{text-decoration-color:var(--lime-d);text-decoration-thickness:2px;text-underline-offset:3px}
+.ref.noimg{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ref.noimg p{color:#d9d9d9}
+.ref.noimg .big{font-size:26px;line-height:1.2;letter-spacing:-.02em;font-weight:500;color:#fff;margin-bottom:12px}
+.ref.noimg .big em{font-style:normal;color:var(--lime)}
+
+.idea.dark{background:var(--ink);color:#fff;border-bottom:0}
+.idea.dark .num{color:#fff}
+.idea.dark .copy p{color:#cfcfcf}
+.idea.dark .copy p:first-child{color:#fff}
+.idea.dark .on{background:#1e1e1e;border-color:#333;color:#fff}
+.idea.dark .ref{background:#1c1c1c;border-color:#2e2e2e}
+.idea.dark .ref p{color:#cfcfcf}
+.idea.dark .ref .img{border-color:#2e2e2e}
+
+/* more + 90 */
+.more{padding:110px 0}
+.more .lead p{max-width:820px}
+.days{background:var(--ink);color:#fff;border-radius:32px;margin:0 32px;padding:80px 0}
+.days h2{color:#fff}
+.days-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.day{background:#1c1c1c;border:1px solid #2e2e2e;border-radius:22px;padding:30px 28px}
+.day b{display:block;font-size:60px;font-weight:500;letter-spacing:-.04em;line-height:1;color:var(--lime)}
+.day small{display:block;font-size:13px;color:#bdbdbd;margin:10px 0 14px;text-transform:uppercase;letter-spacing:.08em}
+.day p{font-size:16px;line-height:1.55;color:#e4e4e4}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about .ph{border-radius:26px;min-height:420px;background:url("media/know-me.jpg") center/cover;position:relative;overflow:hidden}
+.about .ph a{position:absolute;left:20px;bottom:20px}
+
+/* closing */
+.closing{background:var(--lime);padding:120px 0 100px;text-align:left}
+.closing h2{font-size:clamp(40px,6.4vw,84px);letter-spacing:-.04em;max-width:1000px}
+.closing p{font-size:19px;max-width:640px;margin-bottom:30px}
+.closing .ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.closing .sig{font-weight:600;letter-spacing:.06em;font-size:13px;margin-right:8px}
+footer{background:var(--ink);color:#9a9a9a;font-size:12px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+/* know-me */
+.km{position:fixed;right:22px;bottom:22px;z-index:80;max-width:400px;transform:translateY(30px);opacity:0;transition:transform .7s var(--ease),opacity .7s var(--ease)}
+.km.show{transform:none;opacity:1}
+.km-card{position:relative;display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:14px 18px 14px 14px;box-shadow:0 18px 50px rgba(0,0,0,.14)}
+.km-face{position:relative;flex:0 0 92px;width:92px;height:92px;border-radius:50%;border:3px solid var(--lime);overflow:hidden;display:block}
+.km-face video{width:100%;height:100%;object-fit:cover;display:block}
+.km-face i{position:absolute;right:5px;bottom:5px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--lime);font-style:normal;font-size:9px;display:grid;place-items:center;padding-left:2px}
+.km-txt small{display:block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.km-txt b{display:block;font-size:18px;font-weight:600;margin:2px 0 3px;letter-spacing:-.01em}
+.km-txt p{font-size:13px;line-height:1.45;color:var(--muted);margin:0 0 10px}
+.km-btns{display:flex;flex-wrap:wrap;gap:6px}
+.km-btns a{font-size:12px;font-weight:500;padding:7px 12px;text-decoration:none;border-radius:999px;border:1px solid var(--ink);white-space:nowrap}
+.km-play{background:var(--ink);color:#fff}
+.km-port{background:var(--lime);border-color:var(--lime)!important}
+.km-x{position:absolute;top:-10px;right:-10px;width:26px;height:26px;border:1px solid var(--line);border-radius:50%;background:#fff;font-size:14px;cursor:pointer;color:var(--muted)}
+.km.mini .km-card{padding:0;border:0;background:transparent;box-shadow:none;backdrop-filter:none}
+.km.mini .km-txt,.km.mini .km-x{display:none}
+.km.mini .km-face{flex-basis:76px;width:76px;height:76px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+
+/* responsive */
+@media(max-width:1080px){
+  .idea .body{grid-template-columns:1fr 360px}
+  .idea .body .sp{display:none}
+  .idea .head{grid-template-columns:130px 1fr}
+}
+@media(max-width:860px){
+  .pills{display:none}
+  .hero-bottom{grid-template-columns:1fr}
+  .hero-bottom .txt{padding:56px 24px}
+  .hero-bottom .ph{min-height:300px}
+  .badge{top:auto;bottom:240px;left:auto;right:24px;transform:none;width:96px;height:96px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .bring .idx{grid-template-columns:1fr 1fr}
+  .idea .head{grid-template-columns:1fr;gap:10px}
+  .idea .body{grid-template-columns:1fr}
+  .ref{position:static}
+  .days{margin:0 12px;padding:56px 0}
+  .days-grid{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr;gap:32px}
+  section,.idea,.more{padding:76px 0}
+}
+@media(max-width:560px){
+  .wrap{padding:0 20px}
+  .logo .x{display:none}
+  nav .btn{padding:9px 14px;font-size:13px}
+  .stat b{font-size:34px}
+  .km{right:12px;bottom:12px;left:12px;max-width:none}
+  .km-face{flex-basis:72px;width:72px;height:72px}
+}
+@media(prefers-reduced-motion:reduce){.badge svg{animation:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mark">x</span>xPay <span class="x">× Sramana Giri</span></a>
+    <div class="pills">
+      <a class="on" href="#story">The story</a>
+      <a href="#bring">What I'll bring</a>
+      <a href="#days">90 days</a>
+      <a href="#about">About me</a>
+    </div>
+    <a class="btn dark" href="https://sramanagiri99-creates.github.io/portfolio/" target="_blank" rel="noopener">Portfolio ↗</a>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="hero-top">
+    <div class="wrap">
+      <div class="kicker rv"><b>XPAY × SRAMANA GIRI</b> · Applying for Marketing Lead</div>
+      <h1 class="rv">Your founders built the attention. Let's make xPay the brand that <span class="serif">catches it.</span></h1>
+    </div>
+    <svg class="star" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#B9CC0A" stroke-width="12" stroke-linecap="square"><line x1="50" y1="5" x2="50" y2="95"/><line x1="5" y1="50" x2="95" y2="50"/><line x1="18" y1="18" x2="82" y2="82"/><line x1="82" y1="18" x2="18" y2="82"/></g></svg>
+  </div>
+  <div class="hero-bottom">
+    <div class="txt">
+      <div class="eyebrow">Hi Soham and Aniket.</div>
+      <div class="sub">Bengaluru · Marketing Lead</div>
+      <p>I spent time with xPay's LinkedIn, YouTube, Instagram, website and blog, and wrote down exactly what I'd do as your Marketing Lead. I'm in Bengaluru, and I'd love to build this with you.</p>
+      <div class="ctas">
+        <a class="btn lime" href="#bring">What I'll bring ↓</a>
+        <a class="btn ghost" href="https://sramanagiri99-creates.github.io/portfolio/" target="_blank" rel="noopener">See my portfolio</a>
+      </div>
+    </div>
+    <div class="ph" role="img" aria-label="A startup team working together around a table"></div>
+    <a class="badge" href="#story" aria-label="Scroll to the story">
+      <svg viewBox="0 0 120 120"><defs><path id="c" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text font-size="10.5" font-family="Instrument Sans" font-weight="600" letter-spacing="2.2"><textPath href="#c">XPAY × SRAMANA · MARKETING LEAD · </textPath></text></svg>
+      <span>↓</span>
+    </a>
+  </div>
+</header>
+
+<section id="story">
+  <div class="wrap">
+    
+    <h2 class="rv">The story <span class="serif">so far.</span></h2>
+    <div class="lead rv">
+      <p>xPay has done the hard part. A YC company from HSR now moves $400M a year for more than 1,200 businesses, and answers support in ten minutes.</p>
+      <p>And people are listening. <a href="https://www.linkedin.com/in/theaniketg" target="_blank" rel="noopener">Aniket</a> has 30.9K followers on LinkedIn. <a href="https://www.linkedin.com/in/soham-mahajan-130142193" target="_blank" rel="noopener">Soham</a> has 22K, and his Onam post alone pulled 770 reactions.</p>
+    </div>
+
+    <div class="stats rv">
+      <div class="stat lime"><b>30.9K</b><span>Aniket on LinkedIn</span></div>
+      <div class="stat lime"><b>22K</b><span>Soham on LinkedIn</span></div>
+      <div class="stat"><b>10.5K</b><span>xPay company page</span></div>
+      <div class="stat dark"><b>5</b><span>YouTube subscribers, no videos</span></div>
+    </div>
+
+    <div class="lead rv">
+      <p>But the attention stops at the founders. The <a href="https://www.linkedin.com/company/xpay-checkout/" target="_blank" rel="noopener">company page</a> has 10.5K followers and is mostly reposts. <a href="https://www.youtube.com/@xpaycheckout" target="_blank" rel="noopener">YouTube</a> has 5 subscribers and no videos. <a href="https://www.instagram.com/xpaycheckout/" target="_blank" rel="noopener">Instagram</a> isn't live. Twenty-one people work at xPay, and almost none of them post. The <a href="https://www.xpaycheckout.com/" target="_blank" rel="noopener">website</a> has the proof, but no case studies, and a different country count on almost every page.</p>
+    </div>
+
+    <div class="gapline rv">The founders reach around 53,000 people. The company catches a fifth of that. <em>That's the gap I'd close.</em></div>
+  </div>
+</section>
+
+<div class="bring" id="bring">
+  <div class="wrap">
+        <h2 class="rv">What I'll bring <span class="serif">to the table.</span></h2>
+    <div class="idx rv">
+      <a href="#i1"><b>01</b><span>Founder-led branding, done properly</span></a>
+      <a href="#i2"><b>02</b><span>Team-led branding</span></a>
+      <a href="#i3"><b>03</b><span>A series that makes payments easy to get</span></a>
+      <a href="#i4"><b>04</b><span>Offline, where founders are</span></a>
+      <a href="#i5"><b>05</b><span>A website that sells</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- 01 -->
+<article class="idea" id="i1">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="num">01<i></i></div>
+      <div>
+        <h3>Founder-led branding, done properly</h3>
+        <div class="on"><b>On:</b> Aniket's and Soham's LinkedIn, and a YouTube channel built around Aniket.</div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="sp"></div>
+      <div class="copy rv">
+        <p>Right now the founders post when they find the time, and it works. Imagine what happens when it's a system.</p>
+        <p>I'll give each founder one clear lane. Aniket becomes the voice of how Indian companies sell to the world: what he sees across $400M of payments, what changes when a market shifts, and what founders get wrong when they go global. Soham keeps telling the story of building xPay, the customers, the team and the wins, because that's what people already love from him.</p>
+        <p>Behind them, I'll run a small content desk. Every week we do one idea call, I write the drafts and keep the calendar, and the founders just say yes. Once a month, Aniket's best idea becomes a longer YouTube video, so his thinking is searchable, not just scrolled past. And I'll track which posts turn into DMs and demos, not just likes.</p>
+      </div>
+      <aside class="ref rv">
+        <div class="img" style="background-image:url('img/wispr.jpg')" role="img" aria-label="Wispr Flow"></div>
+        <div class="rt">
+          <small>Inspired by</small>
+          <p><a href="https://wisprflow.ai/" target="_blank" rel="noopener">Wispr Flow</a>, which built its brand around its co-founder <a href="https://wisprflow.ai/tanay" target="_blank" rel="noopener">Tanay Kothari</a>, through founder posts and long videos that made people buy into him before the product.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+
+<!-- 02 -->
+<article class="idea" id="i2">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="num">02<i></i></div>
+      <div>
+        <h3>Team-led branding</h3>
+        <div class="on"><b>On:</b> LinkedIn, through the xPay team.</div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="sp"></div>
+      <div class="copy rv">
+        <p>xPay sells to very different people. A SaaS founder, a CFO, a CTO and an enterprise payments head all trust different voices. Today, all of them hear from the same two founders.</p>
+        <p>I'll match each buyer to the most believable person at xPay. Finance teams will hear from xPay's finance and compliance people about FIRC, tax and risk. CTOs will hear from engineers about integrations and uptime. Enterprise buyers will hear from the account managers who solve their problems every day.</p>
+        <p>We'll start small, with five or six people posting once a week. I'll handle the ideas, drafts and edits so it never feels like extra work for them, and we'll track it like any other channel: impressions, profile visits and inbound messages.</p>
+      </div>
+      <aside class="ref rv">
+        <div class="img" style="background-image:url('img/clay.png')" role="img" aria-label="Clay"></div>
+        <div class="rt">
+          <small>Inspired by</small>
+          <p><a href="https://www.clay.com/" target="_blank" rel="noopener">Clay</a>, which grew on LinkedIn by letting the most credible person for each buyer do the talking (<a href="https://postiv.ai/linkedin-team-strategy/clay" target="_blank" rel="noopener">how they did it</a>). For a B2B product like xPay, 21 real voices will always beat one logo.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+
+<!-- 03 -->
+<article class="idea dark" id="i3">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="num">03<i></i></div>
+      <div>
+        <h3>A series that makes payments easy to get</h3>
+        <div class="on"><b>On:</b> Instagram Reels, YouTube Shorts and LinkedIn video.</div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="sp"></div>
+      <div class="copy rv">
+        <p>Cross-border payments are boring to explain and painful to live through. So I wouldn't explain them. I'd tell stories.</p>
+        <p>The series is called "Made in HSR": a short comedy about a small Bengaluru startup and its customers across America. One customer replies "sounds good" and leaves the team guessing all day. Another books every call at 3 AM Indian time. And somewhere in each episode, one idea gets quietly explained: why a card from Ohio gets declined, why dollars take days to land, what a FIRC actually is.</p>
+        <p>xPay is never pushed. It's just there in the background, the reason the money finally lands. We'd start with six episodes, see what people love, and build from there.</p>
+      </div>
+      <aside class="ref rv">
+        <div class="img" style="background-image:url('img/roomies.jpg');background-position:center top" role="img" aria-label="Roomies on Instagram"></div>
+        <div class="rt">
+          <small>Inspired by</small>
+          <p><a href="https://www.instagram.com/roomiesroomiesroomies/" target="_blank" rel="noopener">Roomies</a>, made by <a href="https://www.biltrewards.com/" target="_blank" rel="noopener">Bilt</a>, a US rent-payments fintech. It's a comedy about roommates in New York, Bilt is never named in the episodes, and rent sits quietly underneath every story (<a href="https://www.prdaily.com/the-scoop-roomies-is-technically-an-ad-it-hasnt-had-a-single-brand-mention/" target="_blank" rel="noopener">PR Daily</a>).</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+
+<!-- 04 -->
+<article class="idea" id="i4">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="num">04<i></i></div>
+      <div>
+        <h3>Offline, where founders are</h3>
+        <div class="on"><b>On:</b> Bengaluru first: HSR, Koramangala, startup events and coworking spaces.</div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="sp"></div>
+      <div class="copy rv">
+        <p>B2B trust is still built face to face. So I'd take xPay into the rooms where founders who sell abroad already spend time.</p>
+        <p>Every month, Aniket hosts a small "Selling Abroad" dinner: twelve to fifteen founders who sell to the US, one honest conversation about what's working and what isn't. At events like <a href="https://saasboomi.org/" target="_blank" rel="noopener">SaaSBoomi</a> and founder meetups, xPay runs a Payment Clinic, a simple desk where any founder can get their international payments, FIRC and tax setup checked in fifteen minutes. And the open AI hackathon Soham already <a href="https://www.linkedin.com/posts/soham-mahajan-130142193_ai-startups-growth-ugcPost-7499448630723043328-yAAv" target="_blank" rel="noopener">announced</a> becomes xPay's signature event for builders.</p>
+        <p>Every dinner, clinic and hackathon also becomes content for the channels above, and warm leads for sales.</p>
+      </div>
+      <aside class="ref rv">
+        <div class="img" style="background-image:url('img/saasboomi.jpg')" role="img" aria-label="A SaaSBoomi founder gathering"></div>
+        <div class="rt">
+          <small>Where founders gather</small>
+          <p><a href="https://saasboomi.org/" target="_blank" rel="noopener">SaaSBoomi</a>, India's SaaS founder community, is one of the rooms where founders who sell abroad already spend time.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+
+<!-- 05 -->
+<article class="idea" id="i5">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="num">05<i></i></div>
+      <div>
+        <h3>A website that sells</h3>
+        <div class="on"><b>On:</b> <a href="https://www.xpaycheckout.com/" target="_blank" rel="noopener">xpaycheckout.com</a></div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="sp"></div>
+      <div class="copy rv">
+        <p>When a founder lands on the website, it should do the convincing even when no one from xPay is in the room.</p>
+        <p>I'd start by making it obvious who xPay is for: Indian businesses selling to the world. Then I'd clean up the trust details. Today the homepage, the <a href="https://www.xpaycheckout.com/careers" target="_blank" rel="noopener">careers page</a> and the <a href="https://docs.xpaycheckout.com/" target="_blank" rel="noopener">docs</a> each give a different number of countries and currencies, and there are small typos like "Recieve" and "PCI DSS Complaint". For a payments brand, those small things matter.</p>
+        <p>Then I'd add what founders look for before they switch: real customer stories with one clear number each, pages for SaaS, edtech, travel and D2C, and a simple calculator that shows fees in rupees, since <a href="https://www.xpaycheckout.com/pricing" target="_blank" rel="noopener">pricing</a> is only in dollars today. The <a href="https://www.xpaycheckout.com/blog" target="_blank" rel="noopener">blog</a> would move to one helpful guide a week, answering what founders actually search for, like how to accept international payments in India, FIRC, and GST on exports.</p>
+      </div>
+      <aside class="ref noimg rv">
+        <div class="rt">
+          <small>One brand, one set of numbers</small>
+          <div class="big">160+, 140+, 180+ or 100+ countries? <em>Pick one.</em></div>
+          <p>Homepage, search description, careers page and docs each say something different today.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+
+<section class="more">
+  <div class="wrap">
+        <h2 class="rv">A few more <span class="serif">ideas.</span></h2>
+    <div class="lead rv">
+      <p>Once a year, xPay could publish "How India Sells to the World", a report built from its own payment data, the way <a href="https://www.deel.com/global-hiring-report-2025/" target="_blank" rel="noopener">Deel's hiring report</a> gets quoted every year. Whenever the market shifts, like when Lemon Squeezy shut down, xPay could have a guide, a webinar and a founder post out within 48 hours; the team already did it once, and it can become a habit. And a short monthly email for founders, with one useful insight and one customer story, would keep xPay close to everyone who isn't ready to sign up yet.</p>
+    </div>
+  </div>
+</section>
+
+<div class="days" id="days">
+  <div class="wrap">
+        <h2 class="rv">My first <span class="serif">90 days.</span></h2>
+    <div class="days-grid">
+      <div class="day rv"><b>30</b><small>First 30 days</small><p>Fix the basics, set up the founder content desk, and launch YouTube.</p></div>
+      <div class="day rv"><b>60</b><small>By 60 days</small><p>Team voices live, the first three customer stories, the first "Made in HSR" episodes, and the first founder dinner.</p></div>
+      <div class="day rv"><b>90</b><small>By 90 days</small><p>Six episodes tested, the first Payment Clinic, new website pages live, and a monthly view of how content turns into leads.</p></div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="rv">
+            <h2>A little <span class="serif">about me.</span></h2>
+      <div class="lead">
+        <p>I've spent 6+ years in content, SEO, brand building, performance marketing and growth. I've co-founded ventures, led a cross-functional team, and I'm the Founding Marketing Lead at RabbleHub, building its marketing from scratch.</p>
+        <p>What I love most is taking a complex product and making people care about it. Payments is exactly that kind of product, and xPay is exactly that kind of team.</p>
+      </div>
+    </div>
+    <div class="ph rv" role="img" aria-label="Sramana Giri">
+      <a class="btn dark" href="https://www.loom.com/share/818b6e750e124f8eb969b23cff944330" target="_blank" rel="noopener">▶ Watch my 2-minute intro</a>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <h2 class="rv">Your founders built the attention. Let's build the brand <span class="serif">together.</span></h2>
+    <p class="rv">Everything I've written here, I've done before in some form. My portfolio shows the campaigns, the content and the brands I've built, including RabbleHub from zero. Take a look, and if it feels right, let's talk.</p>
+    <div class="ctas rv">
+      <span class="sig">SRAMANA GIRI</span>
+      <a class="btn dark" href="https://sramanagiri99-creates.github.io/portfolio/" target="_blank" rel="noopener">See my portfolio →</a>
+      <a class="btn" href="https://www.loom.com/share/818b6e750e124f8eb969b23cff944330" target="_blank" rel="noopener">Watch my 2-minute intro →</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>XPAY × SRAMANA GIRI</span><span>Numbers checked 02–04 Dec 2026 · All brands belong to their owners · Photo: Unsplash</span></div></footer>
+
+<aside class="km" id="km" aria-label="Know about Sramana">
+  <div class="km-card">
+    <button class="km-x" id="kmX" aria-label="Minimise">×</button>
+    <a class="km-face" href="https://www.loom.com/share/818b6e750e124f8eb969b23cff944330" target="_blank" rel="noopener" aria-label="Watch Sramana's video in a new tab"><video src="media/know-me.mp4" poster="media/know-me.jpg" muted loop playsinline autoplay preload="metadata"></video><i>▶</i></a>
+    <div class="km-txt">
+      <small>Know about me</small>
+      <b>Hi, I'm Sramana!</b>
+      <p>A 3-minute hello: who I am, and the growth work I've done so far.</p>
+      <div class="km-btns"><a class="km-play" href="https://www.loom.com/share/818b6e750e124f8eb969b23cff944330" target="_blank" rel="noopener">▶ Watch my video</a><a class="km-port" href="https://sramanagiri99-creates.github.io/portfolio/" target="_blank" rel="noopener">Portfolio</a></div>
+    </div>
+  </div>
+</aside>
+
+<script>
+(function(){
+  var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var rvs=document.querySelectorAll(".rv");
+  if("IntersectionObserver" in window&&!reduce){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{rootMargin:"0px 0px -6% 0px"});rvs.forEach(function(e){io.observe(e);});}
+  else{rvs.forEach(function(e){e.classList.add("in");});}
+
+  var links=document.querySelectorAll(".pills a"),ids=["story","bring","days","about"];
+  addEventListener("scroll",function(){var cur=0;ids.forEach(function(id,i){var el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<140)cur=i;});links.forEach(function(a,i){a.classList.toggle("on",i===cur);});},{passive:true});
+
+  var km=document.getElementById("km"),mini=false;try{mini=sessionStorage.getItem("kmMini")==="1";}catch(e){}
+  if(mini)km.classList.add("mini");var shown=false;function show(){if(shown)return;shown=true;km.classList.add("show");}
+  addEventListener("scroll",function(){if(scrollY>innerHeight*.6)show();},{passive:true});setTimeout(show,6000);
+  document.getElementById("kmX").addEventListener("click",function(){km.classList.add("mini");try{sessionStorage.setItem("kmMini","1");}catch(e){}});
+  if(reduce){var kv=km.querySelector("video");kv.removeAttribute("autoplay");kv.pause();}
+})();
+</script>
+</body>
+</html>
